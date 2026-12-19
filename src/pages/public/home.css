@@ -1,0 +1,175 @@
+@import '@fontsource-variable/vazirmatn';
+.av {
+  --navy:#04162f; --gold:#ca790d; --shade:0 .7em 1.4em #1d20342b;
+  font:700 1.113586vw/1.6 'Vazirmatn Variable',sans-serif;
+  color:var(--navy); background:radial-gradient(ellipse at 70% 30%,#faf9f9,transparent 58%),linear-gradient(#efedef,#f3eeee 72%,#ebe6e5);
+  overflow:hidden;
+}
+.av-art{display:block;width:100%;background:url(/assets/home/art.png) no-repeat}
+.av svg{width:1.35em;height:1.35em;display:inline-block}
+.av :is(button,a):hover{filter:brightness(1.13);text-decoration:underline}
+.av .av-gold{background:linear-gradient(35deg,#ab670a,#d8902b 52%,#fac377);border-radius:5em;display:flex;align-items:center;justify-content:center;gap:.45em;color:white;box-shadow:inset 0 0 0 .1em #f3bb5580,0 .5em 1em #04162f33;font-weight:900}
+.av-hero{height:39em;background-size:cover;background-position:center;position:relative;color:white;clip-path:polygon(0 0,100% 0,100% 88%,90% 100%,10% 100%,0 88%)}
+.av-hero:first-child:has(.av-slide[data-first=true]){background-image:linear-gradient(#041c3c,transparent 15%),url(/assets/home/art.png)!important;background-size:100% auto;background-position:top}
+.av-hero::before,.av-hero::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent 53%,#061e3bf5 66%,#001329 100%);mask-image:linear-gradient(black 66%,transparent 86%);pointer-events:none}
+.av-hero::after{background:linear-gradient(100deg,#12345c,#00152e);mask-image:linear-gradient(black 10%,transparent 16%)}
+.av header,.av nav,.av footer>div,.av-copy>div,.av-stats,.av-benefits,.av-channel,.av-cta,.av-news>div,.av-reviews>div,.av-related{display:flex;align-items:center;justify-content:space-between}
+.av header{position:relative;z-index:2;margin:auto;width:76.8em;height:5.5em}
+.av header>a:first-child{width:11.7em}
+.av nav{width:36em;font-size:1.1em}
+.av header nav a:first-child{border-bottom:.16em solid orange;color:#ffdfa9;font-weight:900}
+.av header .av-gold{width:9.3em;height:2.8em}
+.av-menu{display:none}
+.av-copy{position:absolute;z-index:1;right:7.25%;top:5.8em;font-size:1.5em;text-shadow:0 .1em .3em #00152e}
+.av h1{font-size:2.25em;line-height:1.37;font-weight:950}
+.av h1 span{display:block;color:#ffb244}
+.av-copy p{font-size:.84em;line-height:1.8;margin: .68em 0 1.35em}
+.av-copy>div{justify-content:start;gap:1.3em;font-size:.86em}
+.av-copy .av-gold{width:9.4em;height:2.8em}
+.av-copy svg{border:1px solid;border-radius:100%;padding:.65em;width:2.5em;height:2.5em;fill:white;margin-left:.45em}
+.av-slide{position:absolute;bottom:6.3em;left:4%;font-size:1.16em;background:#081427cf;padding:.22em 1em;border-radius:3em}
+.av-wrap{width:90%;margin:-5.6em auto 0;position:relative}
+.av-benefits{height:9.6em;background:linear-gradient(#f0f0f2,#e4e4e7);border-radius:2.4em;box-shadow:var(--shade);white-space:pre-line;text-align:center;font-size:1em}
+.av-benefits div{width:20%;font-size:1.16em;font-weight:850;position:relative}
+.av-benefits div+div:after{content:'';position:absolute;right:0;top:10%;height:80%;border-right:1px solid #bec2cc}
+.av-benefits span{width:auto;height:3.3em;margin:0 auto .2em;mix-blend-mode:multiply}
+.av-services,.av-about{display:grid;grid-template-columns:39.4% 1fr;gap:3.7%;margin:1.9em 0;height:20.5em}
+.av h2,.av-services strong{display:block;font-size:1.5em;line-height:1.25;font-weight:950;border-right:.14em solid var(--gold);padding-right:.46em}
+.av h2 small{display:block;font-size:.64em;font-weight:700;margin-top:.32em}
+.av-services strong{font-size:1.1em;margin:.55em 0 1em;color:var(--gold)}
+.av-services h2{font-size:2em}
+.av-services p{font-size:1.05em;line-height:1.65;margin:1em .3em .65em}
+.av-services a{display:flex;align-items:center;justify-content:center;color:#b86500;border:1px solid;border-radius:2em;width:12em;height:2.75em;gap:.5em}
+.av-film,.av-stats,.av-channel a,.av-about>div,.av-cta{overflow:hidden;border-radius:1.8em;box-shadow:0 .8em 1.25em #05162c40;background:var(--navy);color:white}
+.av-film{align-self:start}
+.av-stats{margin-top:.45em;height:6.35em;border-radius:1.1em;background:linear-gradient(#273e5a,#03132a);text-align:center;line-height:1.38}
+.av-stats div{width:33.33%;font-size:.95em}
+.av-stats div+div{border-right:1px solid #ffffff44}
+.av-stats svg{color:#ffa832;width:2.1em;height:2.1em}
+.av-stats b{display:block;font-size:1.35em}
+.av-channel{position:relative;width:95%;margin:1.25em auto 0}
+.av-channel a{width:18.55%;height:10.15em;position:relative;border-radius:1.1em}
+.av-channel span{height:100%}
+.av-channel b{display:grid;place-items:end center;position:absolute;inset:0;background:linear-gradient(transparent 46%,#000b1a);padding-bottom:.8em;font-size:1.1em}
+.av-arrow{position:absolute;top:50%;transform:translateY(-50%);background:white;display:grid;place-items:center;width:3em;height:3em;border-radius:50%;box-shadow:0 .4em .9em #11223a33}
+.av-arrow svg{stroke-width:3}
+.av-arrow.next{left:-4em}.av-arrow.prev{right:-4em}
+.av-dots{display:flex;gap:.7em;justify-content:center;margin-top:1.6em}
+.av-dots button{border-radius:50%;background:#c9c7c9;width:.8em;height:.8em}
+.av-dots button[aria-pressed=true]{background:var(--gold)}
+.av #partners>span{border-radius:1.2em;box-shadow:var(--shade);margin-top:.65em}
+.av-about{gap:1.3%;height:16.4em;margin-bottom:1.7em}
+.av-about>div{position:relative;padding:2.25em 2.25em 0;background:linear-gradient(140deg,#063367,#031429 76%,#414655)}
+.av-about>div>span,.av-cta>span:nth-child(2){position:absolute;left:0;top:0;width:64%;mask-image:linear-gradient(90deg,black 75%,transparent)}
+.av-about h2{margin-bottom:.8em}
+.av-about p{font-size:1.12em;margin-bottom:.22em}
+.av-about svg{width:1.05em;height:1.05em;background:var(--gold);padding:.15em;border-radius:100%;margin-left:.5em}
+.av-about a{width:9.2em;height:2.5em;margin-top:.5em}
+.av-news{position:relative}
+.av-news>button{position:absolute;left:0;top:1.7em;color:var(--gold)}
+.av-news>div{margin-top:1.35em}
+.av-news>div button,.av-related button{width:23%;background:linear-gradient(#ccc7c8,#fff);border-radius:1em;box-shadow:var(--shade);overflow:hidden;text-align:right;height:12.6em}
+.av-news>div button:is(:first-child,:last-child){width:24.6%}
+.av-news span{height:7.3em}
+.av-news b,.av-news small{display:block;padding:0 1em}
+.av-news b{margin:.65em 0 .2em;line-height:1.2;height:2.45em}
+.av-news small{color:#57657a}
+.av-news svg{margin-left:.6em}
+.av-reviews{margin:1.7em 0 3.25em}
+.av-reviews>div{position:relative;margin-top:.55em}
+.av-related{width:51.6%}
+.av-related button{width:31%;height:9.7em;text-align:center;font-size:.9em;padding-bottom:1.3em;font-weight:900}
+.av-related span{margin-bottom:.65em}
+.av-reviews blockquote{width:43.5%;background:#ffffff80;border-radius:1.4em;padding:1.25em 3em 0 1em;white-space:pre-line;position:relative;height:9.7em}
+.av-reviews blockquote span{width:6.8em;float:left;margin-left:1.5em;border-radius:50%;box-shadow:var(--shade)}
+.av-reviews blockquote b{display:block;margin-top:1.1em;font-size:1.15em}
+.av-reviews .av-dots{position:absolute;top:95%;left:43%}
+.av-reviews .next{left:-1.7em}.av-reviews .prev{right:-1.7em}
+.av-cta{height:8.4em;position:relative;padding:0 2em 0 3em}
+.av-cta>span:first-child{width:17em}
+.av-cta>span:nth-child(2){width:44%;left:32%;height:100%;mask-image:linear-gradient(90deg,transparent,black 23% 82%,transparent)}
+.av-cta>div{position:relative;font-size:1.07em}
+.av-cta a{margin-top:.85em;margin-right:auto;width:8.3em;height:2.8em}
+.av footer{background:linear-gradient(#606b7a,#29384d 17%,#001127 17%);height:22.3em;margin-top:-3em;padding:7em 5% 0;color:white;text-align:center}
+.av footer>div{border-bottom:1px solid #ba811f;padding-bottom:3em;margin-bottom:1.4em}
+.av footer>div>span,.av footer a:has(span){width:12em}
+.av footer nav{width:34em;font-size:1em}
+.av footer small{font-size:.94em}
+.av dialog{margin:auto;padding:2em;width:min(90%,650px);border-radius:1em;color:inherit;font-size:16px}
+.av dialog button{float:left}
+.av dialog span{margin-top:1em;border-radius:1em}
+.av dialog::backdrop{background:#011128cb}
+
+.av-hero::before{background:linear-gradient(90deg,transparent 55%,#051b36 62%,#061930 91%,#001329);mask-image:linear-gradient(black 80%,transparent 86%)}
+.av-slide{background:linear-gradient(90deg,#0d1a26,#312323,#101b28)}
+.av-hero::after{mask-image:linear-gradient(black 11%,transparent 16%)}
+@media(max-width:680px){
+ .av{font-size:2.5vw}
+ .av-hero{height:46em;background-size:auto 100%!important;background-position:34% center!important}
+ .av-hero:has([data-first=true]){background-size:auto 240%!important;background-position:12% 0!important}
+ .av-hero::before{background:linear-gradient(#04162f 1%,transparent 27%,#031329ee 57%);mask:none}
+ .av header{width:90%}
+ .av-menu{display:block;font-size:1.75em}
+ .av header nav{display:none}
+ .av header.open nav{display:grid;position:absolute;top:4em;left:0;background:#061930;padding:1em;width:14em;line-height:2.6;font-size:1.4em}
+ .av-copy{top:12em;font-size:1.32em}
+ .av-slide{bottom:4.4em;left:1em}
+ .av-wrap{margin-top:-3.5em}
+ .av-benefits{font-size:.77em;height:auto;flex-wrap:wrap;justify-content:center;gap:1em 0;padding:1em 0}
+ .av-benefits div{width:33%}
+ .av-services,.av-about{display:flex;flex-direction:column;gap:1.5em;height:auto}
+ .av-services>div{font-size:1.1em}
+ .av-film,.av-about>div{width:100%}
+ .av-about>div{font-size:.75em;height:16.5em}
+ .av-channel{width:91%}
+ .av-channel a{width:48%}
+ .av-channel a:nth-child(n+3){display:none}
+ .av-arrow.next{left:-3em}.av-arrow.prev{right:-3em}
+ .av #partners{margin-top:1.5em}
+ .av #partners>span{height:3.6em}
+ .av-news>button{top:-.3em}
+ .av-news>div,.av-reviews>div{flex-wrap:wrap;gap:1em}
+ .av-news>div button:nth-child(n){width:48%}
+ .av-related,.av-reviews blockquote{width:100%}
+ .av-related button{font-size:.83em;height:10.4em}
+ .av-reviews{margin-bottom:4em}
+ .av-cta{padding:1em}
+ .av-cta>div{width:63%;font-size:.95em}
+ .av-cta>span:first-child{width:11em}
+ .av-cta>span:nth-child(2){display:none}
+ .av footer>div{flex-wrap:wrap;gap:2em}
+ .av footer nav{order:3}
+}
+
+.av-benefits span{filter:brightness(1.09) contrast(1.09)}
+.av header .av-art,.av-cta>span:first-child{mask-image:linear-gradient(90deg,transparent,#000 4% 96%,transparent),linear-gradient(transparent,#000 14% 86%,transparent);mask-composite:intersect}
+.av header .av-gold svg{width:1.05em;fill:white}
+.av header nav{margin-left:-3em}
+.av-hero::before{background:linear-gradient(90deg,transparent 55%,#071f39 62.5%,#04182e 93%,transparent 100%);mask-image:linear-gradient(black 80%,transparent 86%)}
+.av-slide{padding-inline:1.6em;background:linear-gradient(90deg,transparent,#171823 7% 86%,transparent);left:3%}
+.av-channel{margin-top:.85em}
+.av-channel span{height:auto;mask-image:linear-gradient(black 85%,transparent)}
+.av-channel a{background:#071526}
+.av-news>div{margin-top:1.15em}
+.av-news>div button{display:flex;flex-direction:column;align-items:stretch}
+.av-related button{font-size:.84em;height:10.4em}
+.av-reviews blockquote{padding-right:2em;line-height:1.45;font-weight:600}
+.av-reviews blockquote b{margin-top:.75em}
+.av footer{background:linear-gradient(transparent 17%,#001127 17% 46%,transparent 46% 68%,#001127 68% 76%,transparent 76%),url(/assets/home/art.png) center bottom/100% auto}
+@media(max-width:680px){
+ .av-hero:has([data-first=true]){background-size:auto 301%!important;background-position:left top!important}
+ .av-hero::before{background:linear-gradient(#04162f 1%,transparent 24%,#031329 46%);mask:none}
+ .av-hero::after{mask-image:linear-gradient(black 9%,transparent 14%)}
+ .av-slide{background:none}
+ .av-copy{top:13.2em}
+ .av footer{background:#001127}
+ .av-reviews .next{left:-1em}.av-reviews .prev{right:-1em}
+ .av header nav{margin:0}
+}
+
+@media(min-width:681px){
+ .av footer>div{border:0;margin-bottom:2em}
+ .av-hero::before{background:linear-gradient(90deg,#06193488,#02162cde),url(/assets/aistudio/Sunset_Landing_at_the_Terminal_42cf6031.png) right top/100% auto;mask-image:linear-gradient(90deg,transparent 55%,black 62.5% 93%,transparent),linear-gradient(black 80%,transparent 86%);mask-composite:intersect}
+ .av-slide{padding:0 3.8em 0 1.6em;bottom:6.7em;background:linear-gradient(90deg,transparent,#191c26 9% 92%,transparent)}
+ .av-reviews blockquote{padding-right:3em;font-size:.95em;height:10.21em}
+}
